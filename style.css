@@ -1,0 +1,266 @@
+.body{
+    background-color: rgb(225, 215, 202);
+}
+.haut {
+    display: flex;
+    box-sizing: border-box;
+    width: 110%;
+    background-color: rgb(225, 215, 202);
+    position: fixed;
+    margin-right: 15%;
+    gap: 300px;
+    margin-top: -15%;
+}
+
+.choix {
+    display: flex;
+    gap: 45px;
+    list-style-type: none;
+    text-decoration: none;
+    margin-left: 16%;
+}
+
+li a {
+    text-decoration: none;
+    color: black;
+    margin-left: 250%;
+}
+
+.descrip {
+    margin-top: 15%;
+    margin-left: 5%;
+    background-color: ;
+}
+
+.imagebi {
+    width: 400px;
+    height: 400px;
+    margin-left: 56%;
+    margin-top: -33%;
+
+}
+
+.bouton {
+    margin-top: 3%;
+    margin-left: 5%;
+}
+
+.Explore {
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(200, 24, 24);
+    border-radius: 5px;
+    margin-top: 2%;
+    border: solid;
+}
+
+.free {
+    padding: 15px;
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin-top: 2%;
+    border: solid;
+}
+
+#Services {
+    background-color: white;
+    margin-top: 15%;
+}
+
+.text {
+    margin-left: 25%;
+}
+
+.troisyi {
+    display: flex;
+    margin-left: 06%;
+    gap: 35px;
+}
+
+.machine {
+    border-color: red;
+    width: 300px;
+    height: 350px;
+}
+
+.fa-box {
+    margin-top: 20%;
+    margin-left: 3%;
+    color: red;
+}
+
+.learn1 {
+    text-decoration: none;
+    color: red;
+    margin-top: 13%;
+    margin-left: 5%;
+}
+
+.AI {
+    border-color: red;
+    width: 300px;
+    height: 350px;
+}
+
+.fa-file {
+    margin-top: 20%;
+    margin-left: 3%;
+    color: red;
+}
+
+.learn2 {
+    text-decoration: none;
+    margin-top: 20%;
+    margin-left: 5%;
+}
+
+.robotic {
+    border-color: red;
+    width: 300px;
+    height: 350px;
+}
+
+.fa-network-wired {
+    margin-top: 20%;
+    margin-left: 3%;
+    color: red;
+}
+
+.learn3 {
+    margin-top: 20%;
+    margin-left: 5%;
+}
+
+#About {
+    background-color: white;
+}
+
+.text2 {
+    margin-left: 18%;
+}
+
+.image2 {
+    width: 350px;
+    margin-left: 3%;
+}
+
+.unbi {
+    margin-left: 50%;
+    margin-top: -28%;
+}
+
+.deuxbi {
+    margin-left: 50%;
+    margin-top: 2%;
+}
+
+.troisbi {
+    margin-left: 50%;
+    margin-top: 1%;
+}
+
+#Team {
+    background-color: white;
+    margin-top: 10%;
+}
+
+.texte {
+    margin-left: 20%;
+}
+
+.text3 {
+    gap: 5px;
+}
+
+.Flora {
+    width: 195px;
+    height: 300px;
+    border: none;
+    margin-left: 5%;
+}
+
+.nom1 {
+    margin-top: -1%;
+    margin-left: 5%;
+}
+
+.prod {
+    margin-top: -7%;
+    margin-left: 6%;
+}
+
+.Evan {
+    width: 195px;
+    height: 300px;
+    margin-top: -25%;
+    margin-left: 28%;
+    border: none;
+}
+
+.nom2 {
+    margin-top: -1%;
+    margin-left: 5%;
+}
+
+.art {
+    margin-top: -7%;
+    margin-left: 6%;
+}
+
+.Taytum {
+    width: 195px;
+    height: 300px;
+    margin-top: -25%;
+    border: none;
+    margin-left: 50%;
+}
+
+.nom3 {
+    margin-top: -1%;
+    margin-left: 5%;
+}
+
+.invest {
+    margin-top: -7%;
+    margin-left: 6%;
+}
+
+.Wyld {
+    width: 195px;
+    height: 300px;
+    margin-top: -25%;
+    margin-left: 73%;
+    border: none;
+}
+
+.nom4 {
+    margin-top: -1%;
+    margin-left: 5%;
+}
+
+.fin {
+    margin-top: -7%;
+    margin-left: 6%;
+}
+.hautbi{
+    width: 25%;
+    height: 10px;
+    margin-left: 65%;
+    margin-top: 5%;
+    color: white;
+}
+.finbi{
+    display: flex;
+    gap: 90px;
+}
+.logo{
+    margin-left: 5%;
+}
+.fin{
+    margin-top: 5%;
+    gap: 200px;
+    display: flex;
+}
